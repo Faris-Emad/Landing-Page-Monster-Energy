@@ -72,7 +72,7 @@ nav ul a:hover {
     justify-content: space-between;
     align-items: center;
     min-height: 70vh;
-    padding-top: 20px; /* ← يرفع المحتوى شوية */
+    padding-top: 20px; 
 }
 
 #home .content img {
@@ -149,4 +149,79 @@ p {
 
 .social a:hover {
     color: #96D200; 
+}
+
+
+/* --- Tablet (max 768px) --- */
+@media (max-width: 768px) {
+    .container {
+        padding: 0 1.5rem;
+    }
+
+    nav ul a {
+        font-size: 18px;
+        padding: 10px;
+    }
+
+    #home .content {
+        flex-direction: column-reverse; 
+        text-align: center;
+        gap: 30px;
+        min-height: auto;
+        padding: 40px 0;
+    }
+
+    #home .content img {
+        width: 320px;
+    }
+
+    #home .content .content-text h1 {
+        font-size: 45px;
+    }
+
+    #home .content .content-text span {
+        font-size: 55px;
+    }
+
+    #home .content .content-text p {
+        max-width: 100%;
+        font-size: 16px;
+    }
+
+    .social {
+        justify-content: center;
+    }
+}
+
+/* --- Mobile (max 480px) --- */
+@media (max-width: 480px) {
+    nav .logo {
+        width: 65px;
+    }
+
+    nav ul a {
+        font-size: 14px;
+        padding: 8px;
+    }
+
+    #home .content img {
+        width: 240px;
+    }
+
+    #home .content .content-text h1 {
+        font-size: 36px;
+    }
+
+    #home .content .content-text span {
+        font-size: 44px;
+    }
+
+    #home .content .content-text p {
+        font-size: 14px;
+    }
+
+    .btn {
+        font-size: 14px;
+        padding: 12px 22px;
+    }
 }
